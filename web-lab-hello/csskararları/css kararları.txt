@@ -1,0 +1,13 @@
+# CSS Kararları
+
+## 1. Breakpoint Seçimi
+Projemi mobil öncelikli (mobile-first) tasarladığım için varsayılan olarak 0-639px arasını mobil kabul ettim. 640px ve üzerini tabletler için, 1024px ve üzerini ise masaüstü ekranlar (desktop) için uygun gördüm. Bu noktalarda içerik (özellikle hakkımda kısmı ve proje kartları) ekran genişliğine uygun olarak yeniden konumlanıyor.
+
+## 2. Layout Tercihleri
+Header ve navigasyon kısmında elemanları yatayda esnek bir şekilde hizalamak için Flexbox kullandım. Proje kartlarında ise hem satır hem sütun bazlı iki boyutlu bir yapıya ihtiyacım olduğu için CSS Grid tercih ettim. Grid'de `auto-fit` kullanarak kartların ekran genişliğine göre otomatik olarak alt satıra geçmesini sağladım.
+
+## 3. Design Tokens
+Tasarımımda tutarlılığı (consistency) sağlamak için renkleri, boşlukları (spacing) ve border-radius değerlerini `:root` içinde CSS değişkenleri olarak tanımladım. Fluid typography için `clamp()` fonksiyonunu kullandım; minimum ve maksimum `rem` değerleri arasına `vw` (viewport width) ekleyerek fontların ekranla birlikte akıcı şekilde büyümesini sağladım.
+
+## 4. Responsive Stratejiler
+Önce mobil ekranlar için (dar ekran) temel ve alt alta dizilen (column) yapıyı kurdum. Ekran büyüdükçe `@media (min-width: ...)` ile yan yana dizilimlere (row) ve daha geniş boşluklara geçtim. Görsellerin taşmasını engellemek için `max-width: 100%` ve `object-fit: cover` kullandım.
