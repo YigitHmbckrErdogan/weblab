@@ -17,6 +17,35 @@
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
+/* Klavye ile gezenler için odak göstergesi (ASLA kaldırma!) [cite: 969, 1226] */
+:focus {
+  outline: 2px solid #2563EB;
+  outline-offset: 2px;
+}
+
+/* Form düzeni */
+.form-group {
+  margin-bottom: 1rem;
+  text-align: left; /* Yazılar sola yaslı olsun */
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.error-msg {
+  color: red;
+  font-size: 0.85rem;
+}
 
 @keyframes logo-spin {
   from {
